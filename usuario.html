@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuario</title>
+    <link rel="stylesheet" href="pintaYcolorea.css">
+</head>
+<body>
+    
+<header>
+
+     <a id="inicio" href="index.html">Volver a la página de inicio</a>
+     <a id="ofertas" href="ofertas.html">Volver a la página de ofertas</a>
+</header>
+<main>
+<p> Bienvenido a esta sección, es privada para los responsables de la pagina, si no tienes autorización, deberias abandonarla </p>
+<form id="formRegistro">
+    <input type="text" id="nombre" placeholder="First Name" required>
+    <input type="text" id="apellido" placeholder="Last Name" required>
+    <input type="email" id="email" placeholder="Email Address" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <button type="submit">Registrar usuario</button>
+</form>
+
+
+<h3>Añadir productos</h3>
+<p id="UsuarioCorrecto">  Bienvenido a la pagina, puedes añadir los productos de tu compra rellenando los campos que se muestran a continuación</p>
+
+<form id="formProducto">
+    <input id="prodFecha"  type="date" placehoder="fecha">
+    <input id="prodNombre" placeholder="Producto">
+    <input id="prodMarca" placeholder="Marca">
+    <input id="prodComercio" placeholder="Comercio">
+    <input id="prodPrecio" type="number" step="0.01" placeholder="Precio">
+    <button type="submit">Añadir producto</button>
+</form>
+
+<h3>Lista de productos</h3>
+<div id="listaProductos">
+ <ul>
+    </ul>
+<p>Total compra: <span id="totalCompra">0.00</span> €</p>
+
+</div>
+
+
+
+
+<div id="usuariosConCompras">
+    <button id="btnMostrarUsuarios">Mostrar Usuarios</button>
+    <div id="listaUsuarios"></div>
+</div>
+<!--Para añadir productos, poner en la barra, del navegador    -->
+
+<script src="usuario.js"></script>
+
+
+    
+
+
+
+
+
+</main>
+<footer><a href="mailto:compraeconomica2026@outlook.es">Envíanos un correo</a></footer>
+
+       
+</body>
+</html>
